@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="cyber6058">
+  <meta name="description" content="An English short film about making You Eat First, a game set over three family dinners in Tainan, Taiwan.">
+  <title>What Ma Remembers · Making You Eat First</title>
+  <style>
+    * { box-sizing: border-box }
+    html { font: 100%/1.5 "Segoe UI", system-ui, sans-serif; background: #182622; color: #fff9ec }
+    body { margin: 0 }
+    main { width: min(92%, 70rem, max(48rem, (100vh - 13rem) * 16 / 9)); margin: clamp(1rem, 5vh, 4rem) auto }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; object-fit: contain }
+    footer { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; margin-top: 1.75rem }
+    h1, p { margin: 0 }
+    h1 { font: bold clamp(2rem, 4vw, 3.2rem)/1.05 Georgia, serif; letter-spacing: -.04em }
+    p { margin-top: .45rem; color: #e7decb }
+    a {
+      display: inline-flex; padding: .7rem 1.3rem; margin-left: auto; border-radius: 99px;
+      background: #fff9ec; color: #182622; text-decoration: none; font-weight: 650;
+    }
+    a:hover { background: #ffce96 }
+    :focus-visible { outline: 3px solid #ffce96; outline-offset: 4px }
+    @media (max-width: 48rem) { a { margin-left: 0 } }
+    @media (max-height: 40rem), (max-width: 40rem) {
+      main { width: 100%; margin: 0 }
+      video { max-height: 100vh; max-height: 100dvh }
+      footer { margin: 1.5rem 5% 2rem }
+    }
+    .embedded main { width: 100%; margin: 0 }
+    .embedded video { height: 100vh; height: 100dvh }
+    .embedded footer { margin: 1.5rem 5% 2rem }
+    .embedded { scrollbar-width: none }
+  </style>
+  <script>if (window.self !== window.top) document.documentElement.classList.add("embedded")</script>
+</head>
+<body>
+  <main>
+    <video src="../making.mp4" poster="../making.jpg" controls playsinline preload="metadata" aria-label="What Ma Remembers, making You Eat First">
+      <a href="../making.mp4" download>Download the film (MP4)</a>
+    </video>
+    <footer>
+      <div>
+        <h1>What Ma Remembers</h1>
+        <p>Making <i>You Eat First</i> · A film by cyber6058</p>
+      </div>
+      <a href="../making.mp4" download>Download film (MP4)</a>
+    </footer>
+  </main>
+</body>
+</html>

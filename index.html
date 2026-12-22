@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="cyber6058">
+  <meta name="description" content="Two games at Taiwanese dinner tables. Save the last bite for Ma in You Eat First, or steal the lobster in Spin the Feast!">
+  <title>Two Tables · Games by cyber6058</title>
+  <style>
+    * { box-sizing: border-box }
+    :root {
+      --paper: #fff9ec;
+      --ink: #202e29;
+      --teal: #135a51;
+      --red: #aa321e;
+      --line: #c9bfa9;
+      font: 100%/1.5 "Segoe UI", system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    body { width: min(92%, 74rem); margin: 0 auto; padding: clamp(1.25rem, 4vw, 3.5rem) 0 }
+    h1, h2, p { margin: 0 }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.04; letter-spacing: -.045em }
+    h1 { font-size: clamp(2.65rem, 6.9vw, 5.75rem) }
+    h2 { font-size: clamp(2rem, 3.3vw, 2.8rem); margin-top: .4rem }
+    a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px }
+    a:focus-visible { outline: 3px solid #0474a0; outline-offset: 4px }
+    a:hover { text-decoration-thickness: 2px }
+    .masthead { display: flex; gap: 1rem; align-items: center; justify-content: space-between }
+    .wordmark { display: flex; align-items: center; gap: clamp(.5rem, 1.5vw, 1.3rem) }
+    .bowls { width: clamp(3.5rem, 9vw, 7.6rem); flex: none }
+    .credit { font-size: .95rem; white-space: nowrap }
+    header > p {
+      margin: 1rem 0 clamp(1.4rem, 3vw, 2.4rem); padding-top: 1rem;
+      border-top: 4px double var(--ink);
+      font: italic clamp(1.27rem, 2.3vw, 1.85rem)/1.3 Georgia, serif;
+    }
+    .games { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 3vw, 2.5rem) }
+    article { --accent: var(--teal); display: flex; flex-direction: column; align-items: flex-start }
+    article + article { --accent: var(--red) }
+    .cover { display: block; width: 100% }
+    img { width: 100%; aspect-ratio: 16/9; display: block; border-radius: .45rem; background: #eee2cc; object-fit: cover }
+    .cover:hover img, .film:hover img { outline: 2px solid var(--accent); outline-offset: 3px }
+    .label {
+      color: var(--accent); font-size: .78rem; line-height: 1.4;
+      letter-spacing: .12em; font-weight: 700; text-transform: uppercase;
+    }
+    article .label { margin-top: 1.25rem }
+    article > p:last-of-type { max-width: 53ch; margin: .72rem 0 1.15rem; font-size: 1.07rem }
+    .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: .15rem 1.25rem; align-items: center }
+    .actions a {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 2.85rem; gap: .5rem; font-size: .95rem; font-weight: 600;
+    }
+    .play { padding: .6rem 1.35rem; background: var(--accent); border-radius: 99px; color: white; text-decoration: none }
+    .play:hover { background: var(--ink) }
+    .play::before { content: ""; border: .34rem solid transparent; border-left: .55rem solid; border-right: 0 }
+    .film {
+      --accent: var(--teal); display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.6rem);
+      border-block: 1px solid var(--line); padding-block: 1.5rem;
+      margin-top: clamp(2rem, 4vw, 3.3rem); text-decoration: none;
+    }
+    .film img { width: 24%; flex: none }
+    .film h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin: .3rem 0 }
+    .watch { margin-left: auto; color: var(--accent); font-weight: 650 }
+    .film:hover .watch { text-decoration: underline }
+    @media (max-width: 44rem) {
+      body { width: min(90%, 34rem) }
+      .masthead { flex-wrap: wrap; gap: .5rem }
+      .games { grid-template-columns: 1fr; gap: 2.5rem }
+      .film { display: grid; grid-template-columns: 30% 1fr; gap: .75rem 1rem }
+      .film img { width: 100% }
+      .watch { margin: 0; grid-column: 2 }
+    }
+    @media (max-width: 25rem) {
+      .film { display: block }
+      .film img { margin-bottom: 1.25rem }
+      .watch { display: block; margin-top: .75rem }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <div class="wordmark">
+        <svg class="bowls" viewBox="0 0 118 76" aria-hidden="true">
+          <g fill="none" stroke="#aa321e" stroke-width="3.5" stroke-linecap="round">
+            <path d="M20 27c7-7-7-9 1-17m11 17c8-9-9-11 2-23m10 23c6-7-7-9 1-17"/>
+            <path d="M85 47l15-38m-9 39 22-34"/>
+          </g>
+          <path fill="#135a51" d="M1 34h60c-2 16-12 27-24 29H25C11 60 3 49 1 34zm18 31h24v5H19z"/>
+          <path fill="#aa321e" d="M59 46h56c-3 15-13 23-24 23h-8C71 68 62 60 59 46zm17 25h22v4H76z"/>
+          <path fill="none" stroke="#fff9ec" stroke-width="2.5" d="M4 40h54M63 51h48"/>
+        </svg>
+        <h1>Two Tables</h1>
+      </div>
+      <p class="credit">Games by <strong>cyber6058</strong></p>
+    </div>
+    <p>Two dinner tables in Taiwan. Who gets the last bite?</p>
+  </header>
+  <main>
+    <div class="games">
+      <article>
+        <a class="cover" href="dinner/" aria-label="Play You Eat First">
+          <img src="dinner.jpg" alt="You Eat First">
+        </a>
+        <p class="label">Family dinner · 1 player</p>
+        <h2>You Eat First</h2>
+        <p>Every time there’s one piece of braised pork left, Ma says she’s full. Across three dinners in Tainan, try to slip it into her bowl.</p>
+        <div class="actions">
+          <a class="play" href="dinner/" aria-label="Play You Eat First">Play</a>
+          <a href="dinner.mp4" download aria-label="Download You Eat First gameplay, MP4">Download gameplay</a>
+        </div>
+      </article>
+      <article>
+        <a class="cover" href="feast/" aria-label="Play Spin the Feast!">
+          <img src="feast.jpg" alt="Spin the Feast!">
+        </a>
+        <p class="label">Street banquet · 1–4 players</p>
+        <h2>Spin the Feast!</h2>
+        <p>Four hungry guests have their eyes on one lobster. Tap to grab a dish, or hold and release to spin the whole table in reverse.</p>
+        <div class="actions">
+          <a class="play" href="feast/" aria-label="Play Spin the Feast!">Play</a>
+          <a href="feast.mp4" download aria-label="Download Spin the Feast! gameplay, MP4">Download gameplay</a>
+        </div>
+      </article>
+    </div>
+    <a class="film" href="making/">
+      <img src="making.jpg" alt="" loading="lazy">
+      <div>
+        <p class="label">Behind the scenes</p>
+        <h2>What Ma Remembers</h2>
+        <p>Making <i>You Eat First</i></p>
+      </div>
+      <span class="watch">Watch the film <span aria-hidden="true">→</span></span>
+    </a>
+  </main>
+</body>
+</html>
